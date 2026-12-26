@@ -2,23 +2,26 @@
 
 > Squad 44 工具、服务器与数据
 
-这里是我为 Squad 44 社区做的一些小项目：从游戏内的迫击炮计算、军械数据，到服务器浏览器和服务器 AI 插件。
-
 **站点入口**：[GT730.TOP 服务导航](https://www.gt730.top/)
+
+这里是我为 Squad 44 社区做的一些项目：从迫击炮计算、军械数据库、服务器浏览器，到服务器 AI 插件、汉化补丁和 PAK 工具。
 
 ## 项目
 
 | 项目 | 说明 |
 | --- | --- |
-| **[S44Bot](https://github.com/GT730/s44bot)** | Squad 44 服务器 AI 士兵插件 · UE4SS Lua · 支持移动、奔跑、射击、复活 |
-| **[S44 Server Browser](https://github.com/GT730/s44-server-browser)** | Squad 44 服务器浏览器 · A2S 采集、实时服务器列表、在线人数历史与图表 |
-| **[PSMC](https://github.com/GT730/psmc)** | Squad 44 迫击炮瞄准计算器 · Vue |
-| **[Weapons](https://github.com/GT730/weapons)** | Squad 44 军械数据库 · 武器 / 弹药 / 载具 / 兵种 / 穿甲曲线 |
+| **[S44Bot](https://github.com/GT730/s44bot)** | Squad 44 服务器 AI 士兵插件 · UE4SS Lua · 会移动、奔跑、射击、复活 |
+| **[S44 Server Browser](https://github.com/GT730/s44-server-browser)** | 服务器浏览器 · A2S 采集、实时列表、人数历史与图表 · [在线演示](https://server.gt730.top:9445/) |
+| **[PSMC](https://github.com/GT730/psmc)** | Squad 44 迫击炮瞄准计算器 · Vue · [在线使用](https://psmc.gt730.top/) |
+| **[Weapons](https://github.com/GT730/weapons)** | 军械数据库 · 武器 / 弹药 / 载具 / 兵种 / 穿甲曲线 · [在线使用](https://weapons.gt730.top/) |
+| **[S44KeyTool](https://github.com/GT730/s44keytool)** | 键位与 160 项游戏设置修改工具 · 自动备份 / 改动预览 / 回滚 · [下载 v2.1](https://github.com/GT730/s44keytool/releases/tag/v2.1) |
+| **[S44 汉化补丁](https://github.com/GT730/s44-cn-patch)** | 中文汉化 + CJK 字体 + PAK 仓库压缩的一键安装器 · [下载 v5.0](https://github.com/GT730/s44-cn-patch/releases/tag/v5.0) |
+| **[S44 Pak Compressor](https://github.com/GT730/s44-pak-compressor)** | Squad 44 PAK 压缩 / 还原工具 · 12 种语言界面 · [下载 v1.0.0](https://github.com/GT730/s44-pak-compressor/releases/tag/v1.0.0) |
 | **[PSMCPro](https://github.com/GT730/psmcapk)** | PSMC 的 Android 全量离线 APK · [下载 v1.6](https://github.com/GT730/psmcapk/releases/tag/v1.6) |
 
 ## 技术栈
 
-`Python` · `Vue` · `JavaScript` · `Lua` · `aiohttp` · `SQLite` · `UE4SS` · `Cloudflare Pages`
+`Python` · `Vue` · `JavaScript` · `Lua` · `C#` · `WinForms` · `aiohttp` · `SQLite` · `UE4SS` · `Cloudflare Pages`
 
 ## 联系
 
