@@ -15,8 +15,8 @@
 | **[PSMC](https://github.com/GT730/psmc)** | Squad 44 迫击炮瞄准计算器 · Vue · [在线使用](https://psmc.gt730.top/) |
 | **[Weapons](https://github.com/GT730/weapons)** | 军械数据库 · 武器 / 弹药 / 载具 / 兵种 / 穿甲曲线 · [在线使用](https://weapons.gt730.top/) |
 | **[S44KeyTool](https://github.com/GT730/s44keytool)** | 键位与 160 项游戏设置修改工具 · 自动备份 / 改动预览 / 回滚 · [下载 v2.1](https://github.com/GT730/s44keytool/releases/tag/v2.1) |
-| **[S44 汉化补丁](https://github.com/GT730/s44-cn-patch)** | 中文汉化 + CJK 字体 + PAK 仓库压缩的一键安装器 · [下载 v5.0](https://github.com/GT730/s44-cn-patch/releases/tag/v5.0) |
-| **[S44 Pak Compressor](https://github.com/GT730/s44-pak-compressor)** | Squad 44 PAK 压缩 / 还原工具 · 12 种语言界面 · [下载 v1.0.0](https://github.com/GT730/s44-pak-compressor/releases/tag/v1.0.0) |
+| **[S44 汉化补丁](https://github.com/GT730/s44-cn-patch)** | 中文汉化 + CJK 字体 + PAK 仓库压缩一键安装器 · 全量约省 46GB · [下载 v5.0](https://github.com/GT730/s44-cn-patch/releases/tag/v5.0) |
+| **[S44 Pak Compressor](https://github.com/GT730/s44-pak-compressor)** | Squad 44 PAK 压缩 / 还原工具 · 全量约省 46GB · 12 种语言界面 · [下载 v1.0.0](https://github.com/GT730/s44-pak-compressor/releases/tag/v1.0.0) |
 | **[PSMCPro](https://github.com/GT730/psmcapk)** | PSMC 的 Android 全量离线 APK · [下载 v1.6](https://github.com/GT730/psmcapk/releases/tag/v1.6) |
 
 ## 技术栈
